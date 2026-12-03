@@ -1,0 +1,8 @@
+{
+  "name": "Vespera London",
+  "description": "Immersive London theatre ticketing, interactive seating charts, real-time performance calendar, attendee insights, and local stagecraft journal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
